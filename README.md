@@ -1,7 +1,7 @@
 # 知乎增强美化 (Zhihu Enhance Beautify)
 
 [![Vibe Coding](https://img.shields.io/badge/Built%20with-Vibe%20Coding-7c3aed?style=flat-square)](https://github.com/yuyuko-o/zhihu-enhance-beautify)
-[![Version](https://img.shields.io/badge/version-2.2.2-1772f6?style=flat-square)](https://raw.githubusercontent.com/yuyuko-o/zhihu-enhance-beautify/main/zhihu-enhance-beautify.user.js)
+[![Version](https://img.shields.io/badge/version-2.2.3-1772f6?style=flat-square)](https://raw.githubusercontent.com/yuyuko-o/zhihu-enhance-beautify/main/zhihu-enhance-beautify.user.js)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](./LICENSE)
 [![Author](https://img.shields.io/badge/Author-yuyuko--o-ec4899?style=flat-square)](https://github.com/yuyuko-o)
 

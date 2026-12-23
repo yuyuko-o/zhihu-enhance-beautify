@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         知乎增强美化
 // @namespace    https://github.com/yuyuko-o/zhihu-enhance-beautify
-// @version      2.2.2
+// @version      2.2.3
 // @author       yuyuko-o
 // @description  宽屏显示、隐藏新版左侧栏、屏蔽广告、隐藏文章头图、限制图片高度、自动隐藏顶栏、屏蔽低赞/低评/用户/关键词/指定类别、默认/快捷收起回答与评论、快捷回到顶部、区分问题文章、移除高亮链接、净化搜索与标题、展开问题描述、显示问题作者与完整时间、置顶时间、直达问题、默认高清原图（无水印）、默认站外直链
 // @homepageURL  https://github.com/yuyuko-o/zhihu-enhance-beautify
@@ -23,7 +23,7 @@
 (function () {
     'use strict';
 
-    const SCRIPT_VERSION = '2.2.2';
+    const SCRIPT_VERSION = '2.2.3';
 
     // =========================================================================
     // Core 1: Config & Storage（完全兼容原有 46 个 GM_getValue 键名）
