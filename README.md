@@ -3,9 +3,9 @@
 [![Vibe Coding](https://img.shields.io/badge/Built%20with-Vibe%20Coding-7c3aed?style=flat-square)](https://github.com/yuyuko-o/zhihu-enhance-beautify)
 [![Version](https://img.shields.io/badge/version-2.2.2-1772f6?style=flat-square)](https://raw.githubusercontent.com/yuyuko-o/zhihu-enhance-beautify/main/zhihu-enhance-beautify.user.js)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat-square)](./LICENSE)
-[![Author](https://img.shields.io/badge/Author-Yuyuko-ec4899?style=flat-square)](https://github.com/yuyuko-o)
+[![Author](https://img.shields.io/badge/Author-yuyuko--o-ec4899?style=flat-square)](https://github.com/yuyuko-o)
 
-> **Vibe Coding 声明**：本项目由 **Yuyuko** 通过 **Vibe Coding**（AI 辅助对话式开发）构建与持续迭代——从知乎新版网页实时 DOM 抓取、样式微调、模块化重构到冷启动性能基准测试，均在人机协作下完成。
+> **Vibe Coding 声明**：本项目由 **yuyuko-o** 通过 **Vibe Coding**（AI 辅助对话式开发）构建与持续迭代——从知乎新版网页实时 DOM 抓取、样式微调、模块化重构到冷启动性能基准测试，均在人机协作下完成。
 
 一款面向知乎新版网页（`www.zhihu.com` / `zhuanlan.zhihu.com`）的单文件油猴（Tampermonkey / Violentmonkey）增强美化脚本，专注于 **干净的居中宽屏阅读体验**、**精细化内容过滤** 以及 **首屏无闪烁的高性能渲染**。
 
@@ -43,7 +43,7 @@
 
 ## 开发说明与开源协议
 
-- **作者**：[Yuyuko (@yuyuko-o)](https://github.com/yuyuko-o)
+- **作者**：[yuyuko-o](https://github.com/yuyuko-o)
 - **开发方式**：Vibe Coding（AI 辅助迭代开发与实机 DOM 验证）
 - **开源协议**：本项目基于 [GPL-3.0](./LICENSE) 协议开源。
 - **致谢**：部分早期功能创意与兼容配置键名参考自开源知乎增强脚本（X.I.U），在此致谢。

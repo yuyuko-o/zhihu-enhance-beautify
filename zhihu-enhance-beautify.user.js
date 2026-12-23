@@ -2,12 +2,10 @@
 // @name         知乎增强美化
 // @namespace    https://github.com/yuyuko-o/zhihu-enhance-beautify
 // @version      2.2.2
-// @author       Yuyuko
+// @author       yuyuko-o
 // @description  宽屏显示、隐藏新版左侧栏、屏蔽广告、隐藏文章头图、限制图片高度、自动隐藏顶栏、屏蔽低赞/低评/用户/关键词/指定类别、默认/快捷收起回答与评论、快捷回到顶部、区分问题文章、移除高亮链接、净化搜索与标题、展开问题描述、显示问题作者与完整时间、置顶时间、直达问题、默认高清原图（无水印）、默认站外直链
 // @homepageURL  https://github.com/yuyuko-o/zhihu-enhance-beautify
 // @supportURL   https://github.com/yuyuko-o/zhihu-enhance-beautify/issues
-// @downloadURL  https://raw.githubusercontent.com/yuyuko-o/zhihu-enhance-beautify/main/zhihu-enhance-beautify.user.js
-// @updateURL    https://raw.githubusercontent.com/yuyuko-o/zhihu-enhance-beautify/main/zhihu-enhance-beautify.user.js
 // @match        *://www.zhihu.com/*
 // @match        *://zhuanlan.zhihu.com/*
 // @exclude      https://www.zhihu.com/signin*
@@ -18,7 +16,7 @@
 // @grant        GM_setValue
 // @grant        window.onurlchange
 // @sandbox      JavaScript
-// @license      GPL-3.0 License
+// @license      GPL-3.0
 // @run-at       document-start
 // ==/UserScript==
 
